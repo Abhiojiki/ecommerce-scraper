@@ -443,26 +443,4 @@ This project is designed to be easily extended:
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 👨‍💻 Author
-
-**Saif Ur Rehman**
-- GitHub: https://github.com/saifrehman100
-- Upwork: https://www.upwork.com/freelancers/~01479c16e91e12c008
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## ⭐ Show Your Support
-
-If this project helped you land a client or inspired your work, please give it a star! ⭐
-
-## 📧 Contact
-
-For questions or collaboration opportunities:
-- Email: saif.rehman2498@gmail.com
-- LinkedIn: www.linkedin.com/in/saif-ur-rehman-1913a7212
-
----
-
 **Note:** This project is for educational and personal use. Always respect websites' Terms of Service and robots.txt when scraping. Use responsibly and ethically.
